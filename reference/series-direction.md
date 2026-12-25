@@ -18,6 +18,7 @@ The times below are for a 2 minute part; stretch them for a longer one. `house-s
 - `[beat]` on its own line adds a half second of silence. Use it before reveals.
 
 ## Direction
+Sound: `house-style.md` rules out drum-like hits, whatever this page says below.
 - **Shot length** about 2 s, rarely over 3.5 s. A new shot on each new idea, cut on the word.
 - **Coverage:** wide to place us, two-shot for a relationship, close-up for a reaction, extreme close-up for a decision.
   Never two shots in a row with the same size and subject.

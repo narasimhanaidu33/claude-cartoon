@@ -35,7 +35,7 @@ the shot list and animation must show both (see the standards in the skill).
 | Key | Values |
 |---|---|
 | `on` | the script words that start the shot, in order |
-| `set` | bedroom, hall, door, office, street, building, pier, memorial, dark, house, gate, yard, kitchen, stairs |
+| `set` | bedroom, hall, door, office, street, building, pier, memorial, dark, house, gate, yard, kitchen, stairs, eliseroom, fronthall (`open` swings the cellar door), shed, cellarsteps, cellardoor (`open` swings it) |
 | `time` | night (default), morning, day, evening: sky, windows and light |
 | `open` | `[start, end]`, 0 to 1: a door or gate swinging |
 | `size` | ecu, close, medium, full |
@@ -43,9 +43,9 @@ the shot list and animation must show both (see the standards in the skill).
 | `pose` | idle, phone, ear, back |
 | `insert` | cutaway instead of a set (fields in `Inserts.tsx`): paper, envelope, photo (`adult`), musicbox, padlock, keys, onekey (`gone`), cards, torn, hand, luggage, bowl, night (`n`, `of`), family, lock, voice, chat, clock, calendar, horns |
 | `move` / `grade` | push, pull, pan, shake, still / night, cold, danger, warm |
-| `sfx` | buzz, knock, horns, boom, heart, whoosh, musicbox |
+| `sfx` | buzz, horns, whoosh, musicbox (boom, heart and knock are muted) |
 | `label` | `[name, relationship]` name card |
-| `items` | loose things: envelope, bike, suitcase, stove. `x`, `y` on screen, `to` to move it, `at` to time it, `front` to draw it over people |
+| `items` | loose things: envelope, bike, suitcase, stove, blanket (puts someone in bed). `x`, `y` on screen, `to` to move it, `at` to time it, `front` to draw it over people |
 | `window`, `peephole` | seen through a window pane, or a peephole |
 
 ### Making people act (inside a `cast` entry)
@@ -55,7 +55,7 @@ the shot list and animation must show both (see the standards in the skill).
 | `at` | `[start, end]` of the movement within the shot, 0 to 1 |
 | `grow`, `lift`, `bend` | come closer or go away; stand or sit; bend down and back up |
 | `reach` | `[{"to": [x, y], "from", "left", "wave", "stir"}]`: move a hand |
-| `prop` | envelope, pot, key, keys, bowl, brush |
+| `prop` | envelope, pot, key, keys, bowl, brush, photo |
 | `laugh`, `lookTo`, `gaze`, `tears`, `wet` | laughing, moving eyes, looking aside, crying, rain |
 | `behind` | stands beyond the gate bars (on the `gate` set) |
 

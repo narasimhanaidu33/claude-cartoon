@@ -3,7 +3,7 @@ import { INK } from "./Person";
 
 // Backgrounds, each a full 1080x1920 SVG group. `t` is seconds since the episode started.
 
-export type SetName = "bedroom" | "hall" | "door" | "office" | "street" | "building" | "pier" | "memorial" | "dark" | "house" | "gate" | "yard" | "kitchen" | "stairs";
+export type SetName = "bedroom" | "hall" | "door" | "office" | "street" | "building" | "pier" | "memorial" | "dark" | "house" | "gate" | "yard" | "kitchen" | "eliseroom" | "fronthall" | "shed" | "cellarsteps" | "cellardoor" | "stairs";
 
 export type Time = "night" | "morning" | "day" | "evening";
 // sky top, sky horizon, ground, wall of the house
@@ -332,6 +332,129 @@ export const Set: React.FC<{ name: SetName; t: number; time?: Time; open?: numbe
             <circle r={15} fill="#D9B36A" />
           </g>
         ))}
+      </g>
+    );
+  // New locations. Each has its own colours and furniture, and its light follows the time of day.
+  const lamp = time === "night" || time === "evening";
+  const wash = time === "night" ? { fill: "#0B1030", o: 0.5 } : time === "evening" ? { fill: "#7A3A20", o: 0.22 } : { fill: "#FFF2CC", o: 0.06 };
+  const light = <rect width={1080} height={1920} fill={wash.fill} opacity={wash.o} />;
+  const glow = (cx: number, cy: number, r: number) =>
+    lamp ? [1, 0.66, 0.36].map((k) => <circle key={k} cx={cx} cy={cy} r={r * k} fill="#FFD08A" opacity={0.12} />) : null;
+  const shaft = (d: string) => (time === "morning" || time === "day" ? <path d={d} fill="#FFE9B0" opacity={0.32} /> : null);
+  if (name === "eliseroom")
+    // Elise's room: plum wallpaper with stripes, a round mirror, a dresser and an iron bed
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#8E6478" />
+        {Array.from({ length: 10 }, (_, i) => (
+          <rect key={i} x={i * 120 + 30} width={28} height={1150} fill="#A07A8C" />
+        ))}
+        <Window x={90} y={230} w={350} h={480} t={t} time={time} />
+        <path d="M 70 200 q 90 280 -10 540 h -60 v -540 Z M 460 200 q -90 280 10 540 h 60 v -540 Z" fill="#D8B9A0" {...S} />
+        <circle cx={820} cy={470} r={170} fill="#B9CBD8" {...S} />
+        <path d="M 730 400 l 80 -70 M 750 470 l 130 -120" stroke="#FFFFFF" strokeWidth={14} opacity={0.6} />
+        <rect x={660} y={760} width={330} height={400} fill="#6B4536" {...S} />
+        <path d="M 660 890 h 330 M 660 1020 h 330" stroke={INK} strokeWidth={8} />
+        <rect y={1150} width={1080} height={770} fill="#5B3F38" />
+        <path d="M -20 930 v 560 M 120 990 v 400 M -20 1010 h 140" stroke="#2A2224" strokeWidth={26} fill="none" />
+        <rect x={-40} y={1230} width={1160} height={330} rx={50} fill="#D9A0A8" {...S} />
+        <rect x={50} y={1180} width={330} height={150} rx={60} fill="#F1E8E0" {...S} />
+        {light}
+        {shaft("M 90 230 H 440 L 900 1920 H 420 Z")}
+        {glow(910, 700, 330)}
+        <path d="M 870 700 h 80 l 30 -90 h -140 Z M 910 700 v 60" fill="#FFE2AC" {...S} />
+      </g>
+    );
+  if (name === "fronthall")
+    // downstairs: green walls, the front door, the staircase going up and the cellar door under it
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#5E7466" />
+        <rect y={880} width={1080} height={300} fill="#6B4C3A" {...S} />
+        <rect x={60} y={330} width={300} height={850} fill="#7A3F35" {...S} />
+        <rect x={100} y={380} width={220} height={190} fill={time === "night" ? "#1D2746" : SKY[time][1]} {...S} />
+        <circle cx={310} cy={800} r={20} fill="#D9B36A" {...S} />
+        {Array.from({ length: 8 }, (_, i) => (
+          <rect key={i} x={440 + i * 80} y={760 - i * 100} width={700} height={100} fill={i % 2 ? "#8A6248" : "#795440"} {...S} />
+        ))}
+        <path d="M 450 640 L 1100 -170" stroke="#2E2018" strokeWidth={28} />
+        <rect x={650} y={860} width={300} height={320} fill="#05060C" />
+        <g transform={`translate(650 0) scale(${1 - 0.75 * open} 1) translate(-650 0)`}>
+          <rect x={650} y={860} width={300} height={320} fill="#3F3027" {...S} />
+          <path d="M 750 860 v 320 M 850 860 v 320" stroke={INK} strokeWidth={6} />
+          <circle cx={910} cy={1030} r={18} fill="#8B8078" {...S} />
+        </g>
+        <rect y={1180} width={1080} height={740} fill="#4A362C" />
+        <path d="M 250 1190 H 690 L 880 1920 H 40 Z" fill="#8E3B42" {...S} />
+        {light}
+        {shaft("M 100 380 H 320 L 760 1920 H 250 Z")}
+        {glow(520, 250, 420)}
+        <path d="M 520 0 v 180 l -70 80 h 140 l -70 -80" fill="#FFE2AC" {...S} />
+      </g>
+    );
+  if (name === "shed")
+    // the garden shed: bare planks, shelves of tools and a lantern
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#8A6A45" />
+        {Array.from({ length: 10 }, (_, i) => (
+          <path key={i} d={`M ${i * 120} 0 V 1150`} stroke="#4E3A26" strokeWidth={9} />
+        ))}
+        <Window x={720} y={300} w={270} h={300} t={t} time={time} />
+        <rect x={60} y={430} width={560} height={40} fill="#5C4430" {...S} />
+        <rect x={100} y={330} width={100} height={100} fill="#8E3B32" {...S} />
+        <rect x={240} y={300} width={80} height={130} fill="#6E7F8C" {...S} />
+        <circle cx={460} cy={370} r={60} fill="none" stroke="#C9A36A" strokeWidth={26} />
+        <path d="M 130 560 v 420 M 80 980 h 100 v 90 h -100 Z M 300 560 v 430 M 250 560 h 100 M 470 560 l 60 430" stroke="#2F333B" strokeWidth={22} fill="none" />
+        <rect y={1150} width={1080} height={90} fill="#6B5034" {...S} />
+        <rect y={1240} width={1080} height={680} fill="#3B2C1E" />
+        {light}
+        {shaft("M 720 300 H 990 L 620 1920 H 160 Z")}
+        {glow(640, 800, 330)}
+        <path d="M 640 0 V 730 M 595 730 h 90 v 120 h -90 Z" stroke={INK} strokeWidth={9} fill="#FFD287" />
+      </g>
+    );
+  if (name === "cellardoor")
+    // the front hall close up on the cellar door under the stairs; `open` swings it
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#5E7466" />
+        <path d="M 0 0 H 1080 V 90 L 0 620 Z" fill="#795440" {...S} />
+        <path d="M 0 620 L 1080 90" stroke="#2E2018" strokeWidth={44} />
+        <rect x={240} y={440} width={620} height={1110} fill="#2E2018" {...S} />
+        <rect x={275} y={475} width={550} height={1075} fill="#05060C" />
+        <g transform={`translate(275 0) scale(${1 - 0.82 * open} 1) translate(-275 0)`}>
+          <rect x={275} y={475} width={550} height={1075} fill="#6B4A36" {...S} />
+          {[385, 495, 605, 715].map((x) => (
+            <path key={x} d={`M ${x} 475 v 1075`} stroke="#3F2B1E" strokeWidth={9} />
+          ))}
+          <path d="M 275 640 h 420 M 275 1330 h 420" stroke="#2F333B" strokeWidth={42} />
+          <rect x={690} y={940} width={100} height={46} rx={10} fill="#9A9288" {...S} />
+          <circle cx={740} cy={1050} r={30} fill="#9A9288" {...S} />
+        </g>
+        <rect y={1550} width={1080} height={370} fill="#4A362C" {...S} />
+        {light}
+        {glow(940, 330, 340)}
+        <path d="M 900 300 h 80 l 30 90 h -140 Z" fill="#FFE2AC" {...S} />
+      </g>
+    );
+  if (name === "cellarsteps")
+    // stone steps going down into the dark, one bare bulb; the same at any hour
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#2F3330" />
+        {Array.from({ length: 24 }, (_, i) => (
+          <rect key={i} x={(i % 4) * 280 - (Math.floor(i / 4) % 2) * 140} y={Math.floor(i / 4) * 170} width={270} height={160} fill="#3C413C" />
+        ))}
+        {Array.from({ length: 8 }, (_, i) => (
+          <rect key={i} x={120 + i * 42} y={900 + i * 105} width={840 - i * 84} height={105} fill={`rgb(${98 - i * 11},${102 - i * 11},${98 - i * 11})`} {...S} />
+        ))}
+        <rect x={456} y={1740} width={168} height={180} fill="#050605" />
+        <path d="M 540 0 V 330" stroke={INK} strokeWidth={9} />
+        {[1, 0.66, 0.36].map((k) => (
+          <circle key={k} cx={540} cy={370} r={420 * k} fill="#FFD08A" opacity={0.1} />
+        ))}
+        <circle cx={540} cy={370} r={40} fill="#FFE9BE" {...S} />
       </g>
     );
   return <rect width={1080} height={1920} fill="#0A0D18" />;

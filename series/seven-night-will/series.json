@@ -164,6 +164,30 @@
         "mouthWidth": 0.85,
         "freckles": false
       }
+    },
+    "young_clara": {
+      "same_as": "clara",
+      "silent": true,
+      "name": "Clara, 16",
+      "look": {
+        "build": "woman",
+        "skin": "#E0B08A",
+        "hair": "bob",
+        "hairColor": "#2E1F1A",
+        "top": "#4F9D8A",
+        "inner": "#F2EFE6",
+        "pants": "#232330",
+        "iris": "#3A2418",
+        "shape": "long",
+        "eyes": 0.9,
+        "eyeGap": -6,
+        "nose": 1.12,
+        "mouthWidth": 0.92,
+        "lipSize": 0.7,
+        "browShape": "straight",
+        "mole": true,
+        "child": true
+      }
     }
   },
   "watermark": "@stories_centrale"

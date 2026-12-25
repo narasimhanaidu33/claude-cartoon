@@ -23,6 +23,7 @@ export type Insert =
   | { kind: "keys" }
   | { kind: "photo"; caption: string; adult?: boolean }
   | { kind: "family" }
+  | { kind: "duo" } // an old photo: a man with his arm around a teenage boy
   | { kind: "night"; n: number; of?: number }
   | { kind: "end"; title: string; sub: string };
 
@@ -164,6 +165,35 @@ export const InsertView: React.FC<{ insert: Insert; tau: number }> = ({ insert: 
               <path d="M 515 870 h 50 v 290 h 60 v 40 h -60 v 40 h 46 v 40 h -96 Z" />
             </g>
           ))}
+        </g>
+      </g>
+    );
+  if (s.kind === "duo")
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#2A1F1C" />
+        <g transform="rotate(-3 540 850)" stroke={INK} strokeWidth={14} strokeLinejoin="round">
+          <rect x={110} y={420} width={860} height={820} fill="#EFE7D2" />
+          <rect x={160} y={470} width={760} height={640} fill="#C9A77A" />
+          <rect x={160} y={930} width={760} height={180} fill="#8C7048" stroke="none" />
+          {/* the father: taller, greying, with a moustache */}
+          <path d="M 250 1110 q 0 -270 150 -290 q 190 10 190 290 Z" fill="#3E4A5E" />
+          <circle cx={405} cy={710} r={105} fill="#D9A47E" />
+          <path d="M 300 700 q 0 -130 110 -125 q 110 5 105 125 q -50 -75 -215 0 Z" fill="#8D8680" />
+          <path d="M 355 755 q 50 -28 100 0" fill="none" />
+          {/* the boy, with Theo's curls */}
+          <path d="M 540 1110 q 0 -200 125 -215 q 135 10 135 215 Z" fill="#B5452F" />
+          <circle cx={668} cy={808} r={82} fill="#D9A47E" />
+          {[[600, 750], [640, 722], [690, 722], [732, 752], [592, 800], [746, 800]].map(([x, y]) => (
+            <circle key={`${x}${y}`} cx={x} cy={y} r={34} fill="#2B1B14" />
+          ))}
+          <path d="M 500 900 q 110 -60 270 70" fill="none" stroke="#3E4A5E" strokeWidth={46} strokeLinecap="round" />
+          <g fill={INK} stroke="none">
+            {[[372, 705], [440, 705], [642, 808], [696, 808]].map(([x, y]) => (
+              <circle key={x} cx={x} cy={y} r={11} />
+            ))}
+          </g>
+          <path d="M 375 785 q 30 22 60 0 M 645 848 q 24 20 48 0" fill="none" strokeWidth={9} />
         </g>
       </g>
     );

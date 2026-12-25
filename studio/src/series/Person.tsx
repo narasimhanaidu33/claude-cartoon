@@ -250,7 +250,7 @@ const Arm: React.FC<{ d: string; color: string }> = ({ d, color }) => (
   </g>
 );
 
-export type Prop = "envelope" | "pot" | "key" | "keys" | "bowl" | "brush";
+export type Prop = "envelope" | "pot" | "key" | "keys" | "bowl" | "brush" | "photo";
 
 const Held: React.FC<{ prop: Prop }> = ({ prop }) => (
   <g stroke={INK} strokeWidth={7} strokeLinejoin="round">
@@ -258,6 +258,15 @@ const Held: React.FC<{ prop: Prop }> = ({ prop }) => (
       <g>
         <rect x={-120} y={-80} width={240} height={160} rx={8} fill="#EBDDBB" />
         <path d="M -120 -76 L 0 14 L 120 -76" fill="none" />
+      </g>
+    ) : null}
+    {prop === "photo" ? (
+      <g>
+        <rect x={-105} y={-125} width={210} height={240} rx={6} fill="#EFE7D2" />
+        <rect x={-85} y={-105} width={170} height={165} fill="#C9A77A" />
+        <circle cx={-30} cy={-35} r={30} fill="#D9A47E" />
+        <circle cx={35} cy={-15} r={24} fill="#2B1B14" />
+        <path d="M -75 60 q 45 -80 90 0 q 30 -55 60 0 Z" fill="#3E4A5E" />
       </g>
     ) : null}
     {prop === "pot" ? (

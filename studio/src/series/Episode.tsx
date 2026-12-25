@@ -34,7 +34,7 @@ export type Shot = {
   window?: boolean; // seen through a window pane
   time?: Time; // the sky and the light
   open?: [number, number]; // how far the door or gate is open, start and end
-  items?: { at?: [number, number]; front?: boolean; kind: "envelope" | "bike" | "suitcase" | "stove"; x: number; y: number; to?: number; until?: number }[]; // loose things in the scene
+  items?: { at?: [number, number]; front?: boolean; kind: "envelope" | "bike" | "suitcase" | "stove" | "blanket"; x: number; y: number; to?: number; until?: number }[]; // loose things in the scene
   label?: [string, string]; // name and relationship, shown at the top
   sfx?: "buzz" | "knock" | "horns" | "boom" | "heart" | "whoosh" | "musicbox";
 };
@@ -49,8 +49,14 @@ export type EpisodeData = {
 };
 export type EpisodeProps = { folder: string; data: EpisodeData | null };
 
-const Item: React.FC<{ kind: "envelope" | "bike" | "suitcase" | "stove"; tau: number }> = ({ kind, tau }) =>
-  kind === "stove" ? (
+const Item: React.FC<{ kind: "envelope" | "bike" | "suitcase" | "stove" | "blanket"; tau: number }> = ({ kind, tau }) =>
+  kind === "blanket" ? (
+    // drawn in front of someone to put them in bed
+    <g stroke={INK} strokeWidth={10} strokeLinejoin="round">
+      <rect x={-600} y={0} width={1200} height={700} rx={60} fill="#D9A0A8" />
+      <path d="M -590 90 h 1180" fill="none" />
+    </g>
+  ) : kind === "stove" ? (
     // a pot on the table, the spoon going round with the cook's hand (see `stir`)
     <g stroke={INK} strokeWidth={9} strokeLinejoin="round">
       <path d={`M ${Math.cos(tau * 5) * 45} ${-170 + Math.sin(tau * 5) * 14} L 0 40`} strokeWidth={26} strokeLinecap="round" />
@@ -127,6 +133,9 @@ const speechAt = (data: EpisodeData, who: string, t: number): Speech | undefined
   const shape = "mbp".includes(c) ? 0.05 : "ao".includes(c) ? 1 : "eiuy".includes(c) ? 0.7 : 0.45;
   return { open: Math.min(1, loud * 1.4) * shape, round: "ouw".includes(c) ? 0.8 : 0, teeth: "eifvszt".includes(c) };
 };
+
+// The owner finds drum-like hits tiring, so these are never played (reference/house-style.md).
+const MUTED = ["boom", "heart", "knock"];
 
 const View: React.FC<{ shot: Shot; t0: number; dur: number; data: EpisodeData }> = ({ shot, t0, dur, data }) => {
   const { fps } = useVideoConfig();
@@ -240,6 +249,13 @@ const View: React.FC<{ shot: Shot; t0: number; dur: number; data: EpisodeData }>
           opacity: shot.insert ? 0.6 : lit ? 0.35 : 1,
         }}
       />
+      {shot.window ? (
+        <svg width={1080} height={1920} style={{ position: "absolute" }}>
+          <path d="M 0 0 H 1080 V 1920 H 0 Z M 120 220 V 1280 H 960 V 220 Z" fill="#6E5A52" fillRule="evenodd" stroke={INK} strokeWidth={14} />
+          <path d="M 540 220 V 1280 M 120 520 H 960" stroke="#3A2A24" strokeWidth={30} />
+          <rect x={90} y={1280} width={900} height={60} fill="#8C7A68" stroke={INK} strokeWidth={10} />
+        </svg>
+      ) : null}
       {shot.label ? (
         <div style={{ position: "absolute", top: 190, width: "100%", textAlign: "center", fontFamily: "Montserrat", fontWeight: 800, color: "#fff" }}>
           <div style={{ display: "inline-block", background: "rgba(10,14,30,0.88)", borderRadius: 24, padding: "18px 44px" }}>
@@ -247,13 +263,6 @@ const View: React.FC<{ shot: Shot; t0: number; dur: number; data: EpisodeData }>
             <div style={{ fontSize: 38 }}>{shot.label[1]}</div>
           </div>
         </div>
-      ) : null}
-      {shot.window ? (
-        <svg width={1080} height={1920} style={{ position: "absolute" }}>
-          <path d="M 0 0 H 1080 V 1920 H 0 Z M 120 220 V 1280 H 960 V 220 Z" fill="#6E5A52" fillRule="evenodd" stroke={INK} strokeWidth={14} />
-          <path d="M 540 220 V 1280 M 120 520 H 960" stroke="#3A2A24" strokeWidth={30} />
-          <rect x={90} y={1280} width={900} height={60} fill="#8C7A68" stroke={INK} strokeWidth={10} />
-        </svg>
       ) : null}
       {shot.peephole ? <AbsoluteFill style={{ background: "radial-gradient(circle 500px at 50% 42%, rgba(0,0,0,0) 80%, #000 100%)" }} /> : null}
     </AbsoluteFill>
@@ -304,7 +313,7 @@ export const Episode: React.FC<EpisodeProps> = ({ folder, data }) => {
       <Audio src={staticFile(`${folder}/vo.wav`)} />
       <Audio src={staticFile("sfx/bed.wav")} loop volume={0.55} />
       {shots.map((shot, i) =>
-        shot.sfx ? (
+        shot.sfx && !MUTED.includes(shot.sfx) ? (
           <Sequence key={i} from={F(times[i])} durationInFrames={F(Math.min(4, end - times[i]))}>
             <Audio src={staticFile(`sfx/${shot.sfx}.wav`)} volume={0.7} />
           </Sequence>

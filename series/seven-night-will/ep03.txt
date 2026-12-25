@@ -1,33 +1,71 @@
-NARRATOR: If Sam had answered that card, then Sam was alive. And their father had known.
-NARRATOR: Helen read the reply, and sat down on the floor.
-HELEN: He had my boy. All this time. He had my boy.
+# time: just after midnight. place: Sam's room, upstairs (the last moments of part 2)
+# action: the door slowly closes; Elise turns back to the empty pillow
+NARRATOR: Behind them, the door of Sam's room slowly closed.
+NARRATOR: And when Elise looked back at the pillow, the second key was gone.
 [beat]
-NARRATOR: The third envelope was on Elise's pillow. She was almost too afraid to touch it.
-NARRATOR: Elise told someone where he was hiding.
-ELISE: I don't remember. I swear, I don't remember anything.
-NARRATOR: Helen pulled her close and rocked her.
-HELEN: Of course you told. You were only four. You told your daddy.
-ELISE: Did I?
-HELEN: Think, sweetheart. Who came for him? Who always had secrets?
-NARRATOR: It fit too well. Their father, the quiet man. The long work trips. The money nobody could explain.
-JONAH: He took him. He took him and watched us blame ourselves.
-CLARA: He couldn't do it alone. Somebody is still helping him.
-NARRATOR: Helen didn't say a word. She only looked out of the window.
-NARRATOR: Down at the gate, Theo was counting his keys.
+NARRATOR: So who was in the room with them?
 [beat]
-NARRATOR: They searched his cottage. They found a photo of their father, with his arm around a teenage boy.
-NARRATOR: On the back it said, our first good year.
+# place: the landing outside Sam's door
+# action: Clara drags the door open; Helen is standing there, and slips the second key into a pocket
+NARRATOR: Clara pulled the door open. There stood their mother.
+HELEN: I heard voices, so I came upstairs.
+NARRATOR: Helen had crept in and taken the second key. Her children never saw.
+# place: Sam's room
+# action: Elise hands Helen the card; Helen reads it and sinks to the floor
+ELISE: Mum, look. Dad wrote to Sam every birthday. This year, Sam wrote back.
+NARRATOR: Helen read it, and sat down on the floor.
+HELEN: Your father had my boy. All these years, he knew where Sam was.
+[beat]
+# time: morning. place: Elise's bedroom, upstairs
+# action: Elise wakes, sees the envelope beside her head, sits up and tears it open
+NARRATOR: When Elise woke, a third envelope was lying beside her head.
+NARRATOR: Someone had been in her room while she slept.
+NARRATOR: Inside it said, on the day Sam vanished, Elise told someone where he was hiding.
+# action: Clara and Jonah run up the stairs, Helen behind them
+NARRATOR: She screamed, and the others ran up the stairs.
+ELISE: I don't remember. I was four. I don't remember any of it.
+# action: Helen sits on the bed, pulls Elise close and rocks her
+NARRATOR: Helen sat on the bed and rocked her.
+HELEN: Of course you told, sweetheart. You told your daddy. And daddy took him away.
+NARRATOR: It seemed to fit. The quiet father. The long work trips. The money nobody could explain.
+JONAH: So Dad took Sam, and watched us blame ourselves.
+CLARA: He couldn't hide a child alone. Someone helped him.
+HELEN: Who did your father hire? Who has the key to every door?
+ELISE: Theo.
+# time: late afternoon. place: downstairs, the kitchen window
+# action: Helen points through the window; Theo is at the gate counting keys
+NARRATOR: Helen pointed out of the window. Theo was at the gate, counting his keys.
+# time: dusk. place: the garden shed, where Theo keeps his bag
+# action: Jonah empties the bag; a photo falls out; Clara picks it up and turns it over
+NARRATOR: While Theo was at the gate, they went through his bag in the garden shed.
+NARRATOR: Out fell a photo of their father, with his arm around a boy of fifteen. It was Theo.
+NARRATOR: On the back, in Dad's writing, were the words, our first good year.
+JONAH: He isn't a stranger. Dad has known him for years.
+# time: night, nine o'clock. place: the front hall, downstairs
+# action: Theo comes in with his keys; Clara holds up the photo
+NARRATOR: At nine, Theo came to lock up. Clara held the photo to his face.
 CLARA: Where is my brother?
-THEO: Please. I can't tell you with her here.
-HELEN: Do you hear that? He's hiding something.
+# action: Theo looks at Helen and steps back
+THEO: I'll tell you. But not while your mother is in the room.
+HELEN: Do you hear that? He wants me gone so he can lie to you.
+# action: Jonah grabs Theo by the collar and pulls him to the cellar door
 NARRATOR: Jonah grabbed him by the collar.
-JONAH: You'll talk when you're ready. Downstairs.
+JONAH: Then you can wait downstairs until you're ready.
 THEO (fast): No. Not the cellar. Anywhere but the cellar. Please!
-NARRATOR: They should have stopped. Clara saw his face, and nearly did.
-NARRATOR: Then she thought of eighteen years, and shut the door.
+# place: the cellar steps
+# action: Jonah pushes Theo down the steps; Clara hesitates, then slams the door
+NARRATOR: Jonah forced him down the steps. Clara saw Theo's face, and nearly stopped it.
+NARRATOR: Then she thought of eighteen years, and shut the door on him.
 [beat]
+# place: the front hall, at the cellar door
+# action: Clara presses her ear to the door
 NARRATOR: Ten minutes later, the shouting ended.
-NARRATOR: Clara put her ear to the wood. In the dark, in a small shaking voice, he was humming.
+NARRATOR: Clara put her ear to the door. Down in the dark, in a small shaking voice, he was humming.
 NARRATOR: Three notes up. Two notes down. A silly little tune about a frog in a hat.
+# time: a bright summer day, eighteen years ago. place: the front garden
+# action: Clara at sixteen sings to Sam at six, and Sam laughs
+NARRATOR: Clara made that song up when she was sixteen. She had only ever sung it to Sam.
 [beat]
-NARRATOR: Clara had made it up. She had only ever sung it to one person.
+# time: night. place: the front hall, at the cellar door
+# action: Clara's hand goes to her mouth; she stares at the locked door
+CLARA (whisper): Sam?
