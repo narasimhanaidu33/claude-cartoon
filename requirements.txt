@@ -1,0 +1,6 @@
+kokoro-onnx
+soundfile
+faster-whisper
+pillow
+pyloudnorm
+numpy

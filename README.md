@@ -1,5 +1,10 @@
 # claude-cartoon
 
+## Story series
+This copy produces multi-part stories as 1.5-2 minute reels and Shorts, drawn in code, with a voice per character.
+Open this folder in Claude Code and type `/make-series`. It asks about genre and style, then waits for your approval of the
+story summary, the voices and the character looks. Technical notes are in [PRODUCTION.md](PRODUCTION.md). The original short-video styles below still work.
+
 A free Claude Code skill that makes short animated cartoons, stickman videos and 3D story shorts (9:16, 25-40 s)
 entirely in code. No image generator, no video model, no stock footage, no Blender: Claude draws every character and
 prop as SVG or builds it in three.js, cuts the scenes on the narration's words, adds captions, reviews its own render

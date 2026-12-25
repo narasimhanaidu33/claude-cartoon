@@ -1,6 +1,6 @@
 ---
 name: claude-cartoon
-description: Make a short animated cartoon, stickman or 3D story video (9:16, 25-40 s, for YouTube Shorts, TikTok or Reels) entirely in code with Remotion. Covers the story, a free local voice (Kokoro), word timings (faster-whisper), an SVG character rig with real joints, a 2.5D story world with a real camera and depth, a 3D story world in three.js (cut-away dioramas, procedural rock, a thermal camera, a camera that never stops) that measures its own frames against a rule book from top 3D shorts, scenes cut on spoken words, captions, a contact-sheet review pass that catches the usual mistakes, and a seamless loop. Also makes the user's own drawing talk with lip-sync (Rhubarb mouth cues, poses lined up, the head bending at the neck) or walk in profile (a cut-out puppet driven by 2-bone IK). Use when the user asks for a cartoon, a stickman video, an animated short, an animated history or true-story short, a 3D animated short or 3D facts short, an animated explainer or a faceless animated video, or a talking or walking cartoon or mascot of themselves.
+description: Make episodes of a narrated story series (9:16, 1.5-2 min reels and Shorts with twists and cliffhangers), or a short animated cartoon, stickman or 3D story video (9:16, 25-40 s, for YouTube Shorts, TikTok or Reels) entirely in code with Remotion. Covers the story, a free local voice (Kokoro), word timings (faster-whisper), an SVG character rig with real joints, a 2.5D story world with a real camera and depth, a 3D story world in three.js (cut-away dioramas, procedural rock, a thermal camera, a camera that never stops) that measures its own frames against a rule book from top 3D shorts, scenes cut on spoken words, captions, a contact-sheet review pass that catches the usual mistakes, and a seamless loop. Also makes the user's own drawing talk with lip-sync (Rhubarb mouth cues, poses lined up, the head bending at the neck) or walk in profile (a cut-out puppet driven by 2-bone IK). Use when the user asks for a cartoon, a stickman video, an animated short, an animated history or true-story short, a 3D animated short or 3D facts short, an animated explainer or a faceless animated video, or a talking or walking cartoon or mascot of themselves.
 ---
 
 # claude-cartoon
@@ -22,6 +22,10 @@ Four styles ship with this skill:
 
 Read `reference/checklist.md` before the first render. Read `reference/prompts.md` if the user wants to see the exact
 prompts this workflow was built from.
+
+## Story series (the main workflow of this project)
+For any multi-part story, reels series or "next part", use the `make-series` skill in `.claude/skills/`, not the short-video
+workflow below.
 
 ## What the user needs
 - Claude Code, Node.js 18+, Python 3.10+, ffmpeg on PATH.

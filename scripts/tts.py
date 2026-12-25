@@ -6,7 +6,7 @@
 Good English voices: am_michael, am_puck, am_fenrir, af_heart, af_bella, bm_george.
 The model files (~340 MB) are downloaded into ./kokoro next to this script on the first run.
 Reads one sentence at a time, trims silence at each sentence edge, caps pauses inside a sentence at 0.16 s and puts
-0.12 s between sentences, so there is no dead air.
+0.12 s between sentences, so there is no dead air. A line holding only [beat] adds 0.5 s of silence.
 """
 import re
 import sys
@@ -50,9 +50,12 @@ def main():
     ensure_model()
     k = Kokoro(str(K / "kokoro-v1.0.onnx"), str(K / "voices-v1.0.bin"))
     lines = [l.strip() for l in Path(story).read_text(encoding="utf-8").splitlines() if l.strip()]
-    sents = [s for l in lines for s in re.split(r"(?<=[.?!])\s+", l) if s]
+    sents = [s for l in lines for s in ([l] if l == "[beat]" else re.split(r"(?<=[.?!])\s+", l)) if s]
     parts, cut, sr = [], 0.0, 24000
     for i, s in enumerate(sents):
+        if s == "[beat]":  # half a second of silence before a reveal
+            parts.append(np.zeros(int(0.5 * sr), dtype=np.float32))
+            continue
         a, sr = k.create(s, voice=voice, speed=speed, lang="en-us")
         idx = np.where(np.abs(a) > THR)[0]
         a = a[max(0, idx[0] - int(0.02 * sr)): idx[-1] + int(0.05 * sr)]

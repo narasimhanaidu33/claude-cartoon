@@ -1,0 +1,8 @@
+# Test scene for faces, voices and lip movement. Not part of any story.
+NARRATOR: The kitchen light was still on when Leo got home.
+MAYA: You're late. I was starting to worry.
+LEO: You can't be here. I watched them lower an empty coffin.
+[beat]
+MAYA (whisper, slow): Then who have you been talking to?
+DANIEL: Leo? Who is in there with you?
+MAYA (fast): Don't open that door!

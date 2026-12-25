@@ -1,0 +1,74 @@
+# time: night (the last moments of part 1, so the story carries straight on)
+NARRATOR: Sam's door was locked. Elise had the only key, and it was still in her pocket.
+[beat]
+NARRATOR: So who had just wound it up?
+[beat]
+# action: Jonah steps to Sam's door, tries the handle and pulls his hand back
+NARRATOR: The music box played on behind the door, slower and slower, until it stopped.
+JONAH: It's an old toy. A spring slipped. That's all.
+ELISE (whisper): Toys don't wind themselves.
+[beat]
+# time: morning
+# action: Elise bends, picks the envelope up from under the door and hands it to Jonah
+NARRATOR: Nobody slept. By morning, a second envelope was waiting under the door.
+NARRATOR: This one had Jonah's name on it.
+[beat]
+NARRATOR: Jonah left the gate open. Then he lied to the police.
+# action: Jonah laughs, shoulders shaking, then stops and looks away
+NARRATOR: Jonah laughed. It was a bad laugh.
+# action: Clara stands up and points at Jonah; he turns on her
+CLARA: You told us you locked it.
+JONAH: I was eleven! I went out on my bike, and I forgot to close it.
+# time: bright summer day, eighteen years ago
+# action: young Jonah rides out, the gate swings open, young Sam walks toward it
+NARRATOR: But Jonah was scared. He told everyone the gate had been locked.
+NARRATOR: A six-year-old can't open a locked gate. So the police decided a stranger had climbed over and taken Sam.
+NARRATOR: For eighteen years, the family hunted that stranger.
+NARRATOR: But there may never have been one. The gate was open. Sam could have walked out on his own.
+# time: morning
+CLARA: So we lost him because of you.
+JONAH: Or because you were on the phone, and never saw him leave.
+[beat]
+# time: still the same morning
+NARRATOR: They were still shouting when the bell rang.
+# action: Helen and Theo stand outside the locked gate; Theo blocks the way
+NARRATOR: Outside the locked gate stood their mother, holding a pot of stew and a small suitcase. Theo stood in her way.
+THEO: Family or not, you don't come in. The will says three.
+HELEN: I don't want the house, young man. I only want my children.
+# action: Clara, Jonah and Elise walk down the path and stop behind the bars
+NARRATOR: The three of them came down the path and stopped behind the bars.
+ELISE: Mum? How did you know we were here?
+HELEN: A letter came. It said my children needed me.
+ELISE: Who sent it?
+HELEN: It wasn't signed. But it was posted yesterday.
+NARRATOR: On the envelope was a seven, with a line through it. Their father had been dead for ten days.
+CLARA: Open the gate, Theo.
+THEO: Three, your father said. Only three.
+# action: Clara reaches through the bars, takes the keys and opens the gate
+NARRATOR: Clara reached through the bars, took his keys and opened the gate herself.
+[beat]
+# time: dusk
+# action: Helen brushes Elise's hair, then sets down Sam's bowl
+NARRATOR: Helen cooked. She brushed Elise's hair. She still set aside a bowl for Sam.
+NARRATOR: For one evening, it almost felt like a family.
+# action: Theo watches Helen through the window
+NARRATOR: But outside the window, Theo never took his eyes off her.
+# time: midnight
+# action: Elise walks up the stairs, turns the key and pushes the door open
+NARRATOR: At midnight, Elise took out her key and opened Sam's door.
+[beat]
+NARRATOR: On the pillow lay a second key, newly cut. Someone else had been coming and going.
+NARRATOR: Beside it was a shoebox.
+NARRATOR: Inside were birthday cards. Seven. Eight. Nine. All the way to twenty four.
+CLARA: He wrote to him every year. Grief does that.
+NARRATOR: Elise picked up the last card. The envelope had already been torn open.
+NARRATOR: Under their father's words, in blue ink, was a reply.
+ELISE (whisper): Thanks, Dad. I remember the house now.
+NARRATOR: It was dated the seventh of May. The seven had a line through it.
+[beat]
+ELISE: He's alive.
+# action: the bedroom door slowly closes (part 3 opens on these last three lines)
+NARRATOR: Behind them, the door of Sam's room slowly closed.
+NARRATOR: And when Elise looked back at the pillow, the second key was gone.
+[beat]
+NARRATOR: So who was in the room with them?

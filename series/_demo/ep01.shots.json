@@ -1,0 +1,10 @@
+[
+  {"on": "The kitchen light", "set": "building", "move": "push"},
+  {"on": "when Leo got", "set": "bedroom", "size": "medium", "cast": [{"who": "leo", "mood": "neutral", "then": "shock"}]},
+  {"on": "You're late", "set": "bedroom", "size": "close", "cast": [{"who": "maya", "mood": "smile", "then": "worried"}], "grade": "warm"},
+  {"on": "You can't be", "set": "bedroom", "size": "close", "cast": [{"who": "leo", "mood": "fear", "tears": true}], "grade": "cold"},
+  {"on": "I watched them", "set": "bedroom", "size": "ecu", "cast": [{"who": "leo", "mood": "sad", "tears": true}], "grade": "cold"},
+  {"on": "Then who have", "set": "dark", "size": "ecu", "cast": [{"who": "maya", "mood": "suspicious", "then": "smirk"}], "grade": "danger", "sfx": "heart"},
+  {"on": "Leo Who is", "set": "door", "size": "medium", "cast": [{"who": "daniel", "mood": "neutral", "then": "angry"}], "sfx": "knock"},
+  {"on": "Don't open that", "set": "bedroom", "size": "close", "cast": [{"who": "maya", "mood": "fear"}], "grade": "danger", "move": "shake", "sfx": "boom"}
+]

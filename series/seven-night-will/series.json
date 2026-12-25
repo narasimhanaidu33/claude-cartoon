@@ -1,0 +1,170 @@
+{
+  "title": "The Seven-Night Will",
+  "parts": 5,
+  "seconds": [
+    90,
+    180
+  ],
+  "narrator": {
+    "speed": 1.0,
+    "voice": "am_michael"
+  },
+  "cast": {
+    "clara": {
+      "name": "Clara",
+      "look": {
+        "build": "woman",
+        "skin": "#E0B08A",
+        "hair": "long",
+        "hairColor": "#2E1F1A",
+        "top": "#5A2F3C",
+        "inner": "#E8E0D2",
+        "pants": "#232330",
+        "iris": "#3A2418",
+        "shape": "long",
+        "eyes": 0.9,
+        "eyeGap": -6,
+        "nose": 1.12,
+        "mouthWidth": 0.92,
+        "lipSize": 0.7,
+        "browShape": "straight",
+        "mole": true
+      },
+      "line": "I told them the same story for eighteen years. Do you really think I would change it now?",
+      "voice": "af_bella"
+    },
+    "jonah": {
+      "name": "Jonah",
+      "look": {
+        "build": "man",
+        "skin": "#D9A67E",
+        "hair": "messy",
+        "hairColor": "#6E4526",
+        "top": "#3E5246",
+        "inner": "#C9C4B8",
+        "pants": "#24262E",
+        "iris": "#5B3A24",
+        "bags": true,
+        "shape": "square",
+        "beard": true,
+        "eyes": 0.9,
+        "nose": 1.2,
+        "mouthWidth": 1.08,
+        "browShape": "straight"
+      },
+      "line": "I was thirteen! I forgot one thing, one time. And you have all been waiting to blame me.",
+      "voice": "am_puck"
+    },
+    "elise": {
+      "name": "Elise",
+      "look": {
+        "build": "woman",
+        "skin": "#E8BC98",
+        "hair": "bob",
+        "hairColor": "#8A4A28",
+        "top": "#40607A",
+        "inner": "#EDE6DA",
+        "pants": "#2A2C3A",
+        "iris": "#4E6B3C",
+        "shape": "round",
+        "eyes": 1.18,
+        "eyeGap": 8,
+        "nose": 0.76,
+        "mouthWidth": 0.9,
+        "lipSize": 1.3,
+        "browShape": "arched",
+        "freckles": true
+      },
+      "line": "I don't remember that summer. I swear I don't. So why am I so scared of those stairs?",
+      "voice": "af_sarah"
+    },
+    "helen": {
+      "name": "Helen",
+      "look": {
+        "build": "woman",
+        "skin": "#DDB093",
+        "hair": "bob",
+        "hairColor": "#A8A29C",
+        "top": "#8A6E8F",
+        "inner": "#F0E9E0",
+        "pants": "#38323E",
+        "iris": "#56708A",
+        "age": 62,
+        "shape": "soft",
+        "eyes": 0.84,
+        "nose": 1.2,
+        "mouthWidth": 1.14,
+        "lipSize": 0.55,
+        "browShape": "arched",
+        "glasses": true
+      },
+      "line": "My poor darlings. Come here. Mummy only ever wanted to keep you safe.",
+      "voice": "af_kore"
+    },
+    "theo": {
+      "name": "Theo",
+      "look": {
+        "build": "man",
+        "skin": "#DBAA84",
+        "top": "#54483C",
+        "inner": "#A9A294",
+        "pants": "#22242A",
+        "hair": "curly",
+        "hairColor": "#2A1A12",
+        "iris": "#6B4A26",
+        "eyes": 1.05,
+        "nose": 0.95,
+        "stubble": true
+      },
+      "line": "I lock the gate at nine. That is what your father asked. Please, not the cellar.",
+      "voice": "am_echo"
+    },
+    "sam": {
+      "name": "Sam",
+      "same_as": "theo"
+    },
+    "young_jonah": {
+      "same_as": "jonah",
+      "silent": true,
+      "name": "Jonah, 11",
+      "look": {
+        "build": "man",
+        "skin": "#DBAA84",
+        "pants": "#22242A",
+        "child": true,
+        "shape": "soft",
+        "hair": "curly",
+        "hairColor": "#8A5A2E",
+        "iris": "#5B3A24",
+        "top": "#E3A72F",
+        "inner": "#F2EFE6",
+        "eyes": 1.4,
+        "nose": 0.62,
+        "mouthWidth": 0.75,
+        "freckles": true
+      }
+    },
+    "young_sam": {
+      "same_as": "theo",
+      "silent": true,
+      "name": "Sam, 6",
+      "look": {
+        "build": "man",
+        "skin": "#D9A67E",
+        "pants": "#24262E",
+        "child": true,
+        "shape": "round",
+        "hair": "messy",
+        "hairColor": "#17110F",
+        "iris": "#6B4A26",
+        "top": "#C0392B",
+        "inner": "#F2EFE6",
+        "eyes": 1.2,
+        "nose": 0.75,
+        "mouthWidth": 0.85,
+        "freckles": false
+      }
+    }
+  },
+  "watermark": "@stories_centrale"
+}

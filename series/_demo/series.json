@@ -1,0 +1,92 @@
+{
+  "title": "Demo scene",
+  "narrator": {
+    "voice": "bm_george",
+    "speed": 1.0
+  },
+  "cast": {
+    "leo": {
+      "name": "Leo",
+      "voice": "am_michael",
+      "look": {
+        "build": "man",
+        "skin": "#D7A57C",
+        "hair": "messy",
+        "hairColor": "#35231C",
+        "iris": "#5B3A24",
+        "top": "#48607A",
+        "inner": "#C9CFD8",
+        "pants": "#232B3D",
+        "stubble": true,
+        "bags": true
+      }
+    },
+    "maya": {
+      "name": "Maya",
+      "voice": "af_heart",
+      "look": {
+        "build": "woman",
+        "skin": "#DCAB85",
+        "hair": "bob",
+        "hairColor": "#7A3322",
+        "iris": "#4E6B3C",
+        "top": "#3F6B58",
+        "inner": "#E4DCCB",
+        "pants": "#262838"
+      }
+    },
+    "daniel": {
+      "name": "Daniel",
+      "voice": "am_fenrir",
+      "look": {
+        "build": "man",
+        "skin": "#EBC3A0",
+        "hair": "swept",
+        "hairColor": "#1E1A22",
+        "iris": "#3D5A78",
+        "top": "#A8855A",
+        "inner": "#3A3F52",
+        "pants": "#2A2630",
+        "glasses": true
+      }
+    },
+    "okafor": {
+      "name": "Okafor",
+      "voice": "bf_emma",
+      "look": {
+        "build": "woman",
+        "skin": "#8A5A3C",
+        "hair": "crop",
+        "hairColor": "#1D1512",
+        "iris": "#3A2416",
+        "lips": "#7C3B38",
+        "top": "#28345A",
+        "inner": "#D8DCE4",
+        "pants": "#1C2136",
+        "age": 45
+      }
+    },
+    "sal": {
+      "name": "Sal",
+      "voice": "am_onyx",
+      "look": {
+        "build": "man",
+        "skin": "#D6A183",
+        "hair": "bald",
+        "hairColor": "#8E8A86",
+        "iris": "#56616B",
+        "top": "#6A4A38",
+        "inner": "#CFC6B4",
+        "pants": "#2D2926",
+        "moustache": true,
+        "bags": true,
+        "age": 58
+      }
+    }
+  },
+  "parts": 1,
+  "seconds": [
+    15,
+    40
+  ]
+}

@@ -1,3 +1,30 @@
+# downloaded models and dependencies
 scripts/kokoro/
-__pycache__/
 scripts/face_landmarker.task
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+
+# generated output (heavy); the folders stay through their .gitkeep files
+studio/out/*
+!studio/out/.gitkeep
+studio/public/build/*
+!studio/public/build/.gitkeep
+studio/public/sfx/*
+!studio/public/sfx/.gitkeep
+
+# secrets and machine-only settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+.claude/launch.json
+
+# personal recordings and clutter
+series/*/recordings/
+series/two-fourteen/
+.DS_Store
+.Rhistory
